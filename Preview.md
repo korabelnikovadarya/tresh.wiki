@@ -1,4 +1,4 @@
-Welcome to the informatic.sem1 wiki!
+Welcome to the wiki!
 
 [About classes](https://docs.python.org/3/tutorial/classes.html)
 
